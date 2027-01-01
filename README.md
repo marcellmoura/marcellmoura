@@ -1,6 +1,6 @@
 # Oi, eu sou o Marcell
 
-<img align="right" height="160" src="imagens/marcell-digitando.gif" alt="Pixel art do Marcell digitando no notebook">
+<img align="right" width="160" height="160" src="imagens/marcell-digitando.svg" alt="Pixel art do Marcell digitando no notebook">
 
 Desenvolvedor web júnior em João Pessoa, formado em Sistemas para Internet pela UNIESP. Crio sites e sistemas, do primeiro rascunho até funcionar no dia a dia de quem usa.
 

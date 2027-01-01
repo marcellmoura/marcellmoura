@@ -9,12 +9,12 @@ Desenvolvedor web júnior em João Pessoa, formado em Sistemas para Internet pel
 ## Tecnologias que uso
 
 <p>
-  <img src="imagens/java.svg" alt="Java" height="24">
-  <img src="imagens/typescript.svg" alt="TypeScript" height="24">
-  <img src="imagens/react.svg" alt="React" height="24">
-  <img src="imagens/nodejs.svg" alt="Node.js" height="24">
-  <img src="imagens/postgresql.svg" alt="PostgreSQL" height="24">
-  <img src="imagens/docker.svg" alt="Docker" height="24">
+  <img src="imagens/java.svg" alt="Java" height="28">
+  <img src="imagens/typescript.svg" alt="TypeScript" height="28">
+  <img src="imagens/react.svg" alt="React" height="28">
+  <img src="imagens/nodejs.svg" alt="Node.js" height="28">
+  <img src="imagens/postgresql.svg" alt="PostgreSQL" height="28">
+  <img src="imagens/docker.svg" alt="Docker" height="28">
 </p>
 
 ## Projetos

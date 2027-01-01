@@ -24,8 +24,3 @@ Desenvolvedor web júnior em João Pessoa, formado em Sistemas para Internet pel
 - **[EnglishTech](https://github.com/englishtech-company/Frontend/pulls?q=is%3Apr+is%3Amerged+author%3Amarcellmoura):** sistema de uma escola de inglês, em equipe. Atuo como desenvolvedor júnior no frontend, em Vue e TypeScript.
 - **[Monitoramento de Preços](https://github.com/marcellmoura/monitoramento-precos-estoque):** lê orçamentos em PDF e compara os preços com o histórico. Projeto da faculdade.
 - **[EnglishTech Schedule](https://github.com/marcellmoura/englishtech-schedule):** aplicativo de celular para agenda de aulas, em versão beta. Projeto da faculdade.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marcellmoura/marcellmoura/cobrinha/cobrinha-escuro.svg">
-  <img src="https://raw.githubusercontent.com/marcellmoura/marcellmoura/cobrinha/cobrinha-claro.svg" alt="Cobrinha que percorre as minhas contribuições do último ano" width="100%">
-</picture>

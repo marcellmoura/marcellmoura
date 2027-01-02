@@ -6,7 +6,7 @@ Desenvolvedor web júnior em João Pessoa, formado em Sistemas para Internet pel
 
 **Estou aberto a vagas na área e a trabalhos avulsos.**
 
-[Meu site](https://marcellmoura.github.io) · [LinkedIn](https://www.linkedin.com/in/marcell-moura-397ba8271/) · [WhatsApp](https://wa.me/5583998876783) · [E-mail](mailto:marcelltmoura@gmail.com)
+[Meu site](https://marcellmoura.github.io) · [LinkedIn](https://www.linkedin.com/in/marcellmoura/) · [WhatsApp](https://wa.me/5583998876783) · [E-mail](mailto:marcelltmoura@gmail.com)
 
 ## Tecnologias que uso
 

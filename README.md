@@ -2,7 +2,7 @@
 
 <img align="right" width="160" height="160" src="imagens/marcell-digitando.svg" alt="Pixel art do Marcell digitando no notebook">
 
-Desenvolvedor web júnior em João Pessoa, formado em Sistemas para Internet pela UNIESP. Crio sites e sistemas, do primeiro rascunho até funcionar no dia a dia de quem usa.
+Desenvolvedor de software júnior em João Pessoa, formado em Sistemas para Internet pela UNIESP. Crio sites e sistemas, do primeiro rascunho até funcionar no dia a dia de quem usa.
 
 **Estou aberto a vagas na área e a trabalhos avulsos.**
 

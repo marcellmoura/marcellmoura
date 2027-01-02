@@ -23,6 +23,6 @@ Desenvolvedor web júnior em João Pessoa, formado em Sistemas para Internet pel
 
 - **[Maebia&Doces](https://marcellmoura.github.io/#maebia-doces):** sistema de gestão, em uso, para um representante que vende doces na rua.
 - **[JM PIX](https://marcellmoura.github.io/#jm-pix):** landing page de uma placa que faz a grua de pelúcia aceitar Pix. Fiz a concepção e a reformulação.
-- **[EnglishTech](https://github.com/englishtech-company/Frontend/pulls?q=is%3Apr+is%3Amerged+author%3Amarcellmoura):** sistema de uma escola de inglês, em equipe. Atuo como desenvolvedor júnior no frontend, em Vue e TypeScript.
+- **[EnglishTech](https://github.com/englishtech-company/Frontend/pulls?q=is%3Apr+is%3Amerged+author%3Amarcellmoura):** sistema de uma escola de inglês, em equipe. Atuo como desenvolvedor júnior no frontend, com Vue e TypeScript, e no backend, com PHP e Laravel.
 - **[Monitoramento de Preços](https://github.com/marcellmoura/monitoramento-precos-estoque):** lê orçamentos em PDF e compara os preços com o histórico. Projeto da faculdade.
 - **[EnglishTech Schedule](https://github.com/marcellmoura/englishtech-schedule):** aplicativo de celular para agenda de aulas, em versão beta. Projeto da faculdade.
